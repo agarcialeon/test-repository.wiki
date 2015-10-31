@@ -1,1 +1,0 @@
-Page to learn how to contribute to the project.
